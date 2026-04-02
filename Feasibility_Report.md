@@ -19,23 +19,23 @@ Of importance is security and compliance. The platform should be capable of prov
 The challenge of combining various sources of data and retaining the ability to process them in real-time is one of the biggest. Also, in order to develop and maintain the system, competent cybersecurity specialists are needed. Regardless of these risks, the presence of mature technologies slows down the total risk in terms of technology risk.
 4. Findings and Recommendations
 Findings
-A number of important points in the feasibility study are identified:
+ A number of important points in the feasibility study are identified:
  
-The need to use CTI platforms is increasing based on the rising cyber threats in the world (ENISA, 2020).
-The technologies needed are already highly developed and are in use.
-CTI platforms are an important enhancement to threat detection and response.
-The start up costs can be great especially on infrastructure and qualified staff.
-Pros
-Improves active cybersecurity and decreases organisational risk.
-Allows real-time tracking and quicker reaction to incidents.
-Favors teamwork by exchanging intelligence.
-Externalizable and applicable to diverse industries.
-Cons
-Expensive initial development and operation.
-Needs constant updates and maintenance of threat data.
-Risk of wrong outcomes in the case of low data quality.
-Recommendation
-According to the discovery, the creation of the Cyber Threat Intelligence Platform is recommended to be developed. The project has high potential to be successful owing to the high demand in the market and the availability of technology. Although there are certain issues of cost and complexity, the long-term advantage of enhancing cybersecurity and mitigating risks surpass these shortcomings.
+ The need to use CTI platforms is increasing based on the rising cyber threats in the world (ENISA, 2020).
+ The technologies needed are already highly developed and are in use.
+ CTI platforms are an important enhancement to threat detection and response.
+ The start up costs can be great especially on infrastructure and qualified staff.
+ Pros
+ Improves active cybersecurity and decreases organisational risk.
+ Allows real-time tracking and quicker reaction to incidents.
+ Favors teamwork by exchanging intelligence.
+ Externalizable and applicable to diverse industries.
+ Cons
+ Expensive initial development and operation.
+ Needs constant updates and maintenance of threat data.
+ Risk of wrong outcomes in the case of low data quality.
+ Recommendation
+ According to the discovery, the creation of the Cyber Threat Intelligence Platform is recommended to be developed. The project has high potential to be successful owing to the high demand in the market and the availability of technology. Although there are certain issues of cost and complexity, the long-term advantage of enhancing cybersecurity and mitigating risks surpass these shortcomings.
 
 References
 Dandurand, L., & Serrano, O. (2013). Towards improved cyber security information sharing. Proceedings of the 5th International Conference on Cyber Conflict, 1–16.
